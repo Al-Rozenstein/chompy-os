@@ -8,7 +8,7 @@
 
 <p align="center">
   
-  <img src="assets/chompers.jpg" width="420" alt="Chompy in his guide dog training vest">
+  <img width="4096" height="3072" alt="chompers" src="https://github.com/user-attachments/assets/e3a8580d-4871-49e2-8e9d-58d9878841d0" />
   
 </p>
 
