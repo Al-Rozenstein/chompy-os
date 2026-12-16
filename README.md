@@ -7,7 +7,9 @@
 ![License](https://img.shields.io/badge/license-belly_rubs-brightgreen)
 
 <p align="center">
+  
   <img src="assets/chompers.jpg" width="420" alt="Chompy in his guide dog training vest">
+  
 </p>
 
 An open-source, four-legged **Autonomous Pedestrian Guidance & Obstacle Avoidance System** currently undergoing pre-production calibration in a residential foster environment.
